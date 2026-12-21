@@ -1,60 +1,60 @@
 {
-    "generated_at_utc": "2026-12-14T10:44:48.236413+00:00",
+    "generated_at_utc": "2026-12-21T02:02:15.601844+00:00",
     "data_source": "Local Parquet Feature Store",
-    "rows": 132912,
+    "rows": 133920,
     "cities": 6,
     "time_min": "2024-06-07 00:00:00",
-    "time_max": "2026-12-16 23:00:00",
-    "average_aqi": 125.812,
+    "time_max": "2026-12-23 23:00:00",
+    "average_aqi": 125.855,
     "max_aqi": 500.0,
     "city_summary": [
         {
             "city": "Al Ain",
-            "rows": 22152,
-            "avg_aqi": 170.09,
+            "rows": 22320,
+            "avg_aqi": 171.38,
             "max_aqi": 500.0,
             "min_aqi": 57.0,
-            "latest_time": "2026-12-16 23:00:00"
+            "latest_time": "2026-12-23 23:00:00"
         },
         {
             "city": "Dubai",
-            "rows": 22152,
-            "avg_aqi": 123.47,
+            "rows": 22320,
+            "avg_aqi": 123.26,
             "max_aqi": 204.0,
             "min_aqi": 61.0,
-            "latest_time": "2026-12-16 23:00:00"
+            "latest_time": "2026-12-23 23:00:00"
         },
         {
             "city": "Sharjah",
-            "rows": 22152,
-            "avg_aqi": 122.62,
-            "max_aqi": 216.25,
+            "rows": 22320,
+            "avg_aqi": 122.48,
+            "max_aqi": 216.0,
             "min_aqi": 69.0,
-            "latest_time": "2026-12-16 23:00:00"
+            "latest_time": "2026-12-23 23:00:00"
         },
         {
             "city": "Ajman",
-            "rows": 22152,
-            "avg_aqi": 122.3,
+            "rows": 22320,
+            "avg_aqi": 122.09,
             "max_aqi": 202.0,
             "min_aqi": 64.0,
-            "latest_time": "2026-12-16 23:00:00"
+            "latest_time": "2026-12-23 23:00:00"
         },
         {
             "city": "Abu Dhabi",
-            "rows": 22152,
-            "avg_aqi": 112.28,
-            "max_aqi": 202.0,
+            "rows": 22320,
+            "avg_aqi": 112.04,
+            "max_aqi": 201.0,
             "min_aqi": 57.0,
-            "latest_time": "2026-12-16 23:00:00"
+            "latest_time": "2026-12-23 23:00:00"
         },
         {
             "city": "Ras Al Khaimah",
-            "rows": 22152,
-            "avg_aqi": 104.12,
+            "rows": 22320,
+            "avg_aqi": 103.87,
             "max_aqi": 213.0,
             "min_aqi": 48.0,
-            "latest_time": "2026-12-16 23:00:00"
+            "latest_time": "2026-12-23 23:00:00"
         }
     ],
     "available_pollutants": [
